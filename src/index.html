@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' lr-img: data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>League Redisplayed</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <!-- Blurred backdrop. -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="backdrop__layer" data-layer="a"></div>
+    <div class="backdrop__layer" data-layer="b"></div>
+    <div class="backdrop__veil"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wordmark">
+      <span class="wordmark__mark" aria-hidden="true"></span>
+      <span class="wordmark__text">League Redisplayed</span>
+    </div>
+
+    <div class="search">
+      <input
+        id="search"
+        type="search"
+        class="search__input"
+        placeholder="Search champions and skins"
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="Search champions and skins">
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Collections">
+      <p class="rail__eyebrow">Browse</p>
+      <a class="rail__link" href="#/champions" data-route="champions">Champions</a>
+      <a class="rail__link" href="#/skinlines" data-route="skinlines">Skin lines</a>
+      <a class="rail__link" href="#/universes" data-route="universes">Universes</a>
+      <a class="rail__link" href="#/all" data-route="all">All splash art</a>
+
+      <p class="rail__eyebrow">Yours</p>
+      <a class="rail__link" href="#/favorites" data-route="favorites">
+        Favourites <span class="rail__count" id="favCount"></span>
+      </a>
+      <a class="rail__link" href="#/settings" data-route="settings">Wallpaper</a>
+
+      <div class="rail__foot">
+        <button class="rail__rotate" id="rotateNow" type="button">
+          <span>Next wallpaper</span>
+        </button>
+        <p class="rail__status" id="rotationStatus"></p>
+        <p class="rail__patch" id="patch"></p>
+      </div>
+    </nav>
+
+    <main class="content" id="content" tabindex="-1">
+      <div class="loading">
+        <span class="loading__diamond" aria-hidden="true"></span>
+        <p class="loading__text">Loading art catalogue</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Fullscreen viewer. -->
+  <div class="viewer" id="viewer" hidden></div>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
