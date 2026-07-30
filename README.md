@@ -58,6 +58,10 @@ better at tile size. *Centered* plus *Fill the screen* usually looks cleanest.
 | `F` | Favourite the open artwork |
 | `Ctrl`/`Cmd` + `R` | Next wallpaper in the rotation |
 
+## Get started
+To install the app. head to the releases tab, and grab the latest version.
+Linux users as well as mac users on intel based systems will have to build the app from source. (see below)
+
 ## Running it (development)
 
 Requires [Node.js](https://nodejs.org/) 18 or newer.
@@ -78,9 +82,9 @@ npm run build:win      # NSIS installer
 npm run build:mac      # dmg
 npm run build:linux    # AppImage
 ```
+Linux users and intel backed mac users will have to build the installer 
 
-Installers land in `dist/`. Icons come from `scripts/gen-icons.js`, which
-`npm run build` runs automatically. No binary assets to keep in sync by hand.
+Installers land in `dist/`
 
 ## Licence
 
