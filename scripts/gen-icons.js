@@ -167,7 +167,7 @@ function render(size, plate) {
 fs.mkdirSync(OUT, { recursive: true });
 
 const targets = [
-  ['icon.png', 256, true],
+  ['icon.png', 512, true],
   ['tray.png', 16, false],
   ['tray@2x.png', 32, false],
   ['tray@3x.png', 48, false],
